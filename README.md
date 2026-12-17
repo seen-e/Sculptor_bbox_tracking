@@ -1,0 +1,2 @@
+# Sculptor_bbox_tracking
+用于sculptor采集数据多视角Bbox追踪
