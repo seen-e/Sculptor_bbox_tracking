@@ -32,6 +32,8 @@ def load(path):
         raise ValueError('segmentation.mode must be existing or signals')
     if c.get('tracking', {}).get('model_type', 'sam3') not in ('sam3', 'sam3.1'):
         raise ValueError('tracking.model_type must be sam3 or sam3.1')
+    if c.get('tracking', {}).get('interval_mode', 'release_context') not in ('release_context', 'seed_window'):
+        raise ValueError('tracking.interval_mode must be release_context or seed_window')
     for section in ('release_bbox', 'segmentation'):
         if c.get(section, {}).get('workers', 1) < 1:
             raise ValueError(section + '.workers must be positive')
@@ -61,6 +63,7 @@ def stage_configs(config):
     settings.update(enabled=True, python=c['runtime']['sam_python'], backend_config=str(root / 'run/candidate_backend.json'),
                     log_path=str(root / 'logs/sam_candidates.log'), sam_source=c['runtime'].get('sam_source'))
     tracking = dict(c['tracking'])
+    tracking.setdefault('interval_mode', 'release_context')
     tracking.update(manifest=str(root / 'run/episodes.json'), annotation_root=str(root / 'action_segmentation'),
                     bbox_root=str(root / 'release_bbox'), output_root=str(root / 'video_tracking'),
                     scratch_root=str(root / 'cache/tracking'), video_cache=str(root / 'cache/videos'),

@@ -49,7 +49,50 @@ def test_extended_release_seed_multiple_targets_and_integer_seconds(tmp_path):
         assert j['directions']['earlier_reverse'][0]==90
         assert j['directions']['earlier_reverse'][-1]==0
         assert {0,30,60,90}<=set(j['directions']['earlier_reverse'])
-        assert j['directions']['later_forward'][-1]==119
+        assert j['directions']['later_forward'][-1]==99
+
+@pytest.mark.parametrize('seed', [60,74,90,99])
+def test_prompt_position_does_not_change_full_context_bounds(tmp_path, seed):
+    _,r,p,cfg=tracking_fixture(tmp_path)
+    r['selected_frame_index']=seed;write(p,r)
+    j=make_plan(cfg)['episodes'][0]['jobs'][0]
+    assert j['directions']['earlier_reverse'][0]==seed
+    assert j['directions']['earlier_reverse'][-1]==0
+    assert j['directions']['later_forward'][0]==seed
+    assert j['directions']['later_forward'][-1]==99
+    assert j['context_end_frame']==100 and j['interval_mode']=='release_context'
+    assert j['end_seconds']==99/30
+    assert all(0<=i<100 for values in j['directions'].values() for i in values)
+
+def test_complete_later_cycle_starts_at_previous_release_end(tmp_path):
+    _,r,p,cfg=tracking_fixture(tmp_path)
+    ap=Path(cfg['annotation_root'])/'sample/episode_000000.json'
+    a=read(ap)
+    a['segments']=[dict(phase='release',start_frame=0,end_frame=12)]+a['segments']
+    a['segments'][1]['start_frame']=12
+    write(ap,a)
+    r['sample']['annotation_sha256']=file_hash(ap)
+    p.unlink();write(p.parent.parent/'release_001/result.json',r)
+    j=make_plan(cfg)['episodes'][0]['jobs'][0]
+    assert j['cycle_start_frame']==12
+    assert j['directions']['earlier_reverse'][-1]==12  # no old +0.5s gap
+    assert j['directions']['later_forward'][-1]==99
+
+def test_context_clipped_at_video_end_and_legacy_missing_context(tmp_path):
+    _,r,p,cfg=tracking_fixture(tmp_path)
+    r['sample']['context_end_frame']=120;r['selected_frame_index']=119;write(p,r)
+    j=make_plan(cfg)['episodes'][0]['jobs'][0]
+    assert j['directions']['later_forward']==[119]
+    assert j['end_seconds']==119/30
+    r['sample'].pop('context_end_frame');r['selected_frame_index']=70;write(p,r)
+    j=make_plan(cfg)['episodes'][0]['jobs'][0]
+    assert j['directions']['later_forward'][-1]==74  # never invent an unrecorded extension
+
+def test_explicit_legacy_seed_window_remains_available(tmp_path):
+    _,_,_,cfg=tracking_fixture(tmp_path)
+    cfg['interval_mode']='seed_window'
+    j=make_plan(cfg)['episodes'][0]['jobs'][0]
+    assert j['directions']['later_forward'][-1]==119
 
 def test_unrecorded_context_and_camera_changes_reject_seed(tmp_path):
     _,r,p,cfg=tracking_fixture(tmp_path)

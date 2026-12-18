@@ -124,6 +124,9 @@ def sample_direction(seed, bound, fps, total_frames, sample_fps, reverse):
 
 
 def make_plan(config, limit=None):
+    interval_mode = config.get('interval_mode', 'release_context')
+    if interval_mode not in ('release_context', 'seed_window'):
+        raise ValueError('interval_mode must be release_context or seed_window')
     manifest = read(config['manifest'])
     episodes, skipped = [], []
     for task in manifest['tasks']:
@@ -160,12 +163,22 @@ def make_plan(config, limit=None):
                 if sample.get('annotation_sha256') != annotation_hash:
                     raise ValueError('seed annotation fingerprint mismatch')
                 fps = task['fps']
-                begin = 0 if ri == 0 else releases[ri - 1]['end_frame'] / fps + config['previous_release_offset_seconds']
-                end = min(seed / fps + config['after_seed_seconds'], (task['frames'] - 1) / fps)
+                cycle_start = 0 if ri == 0 else releases[ri - 1]['end_frame']
+                if interval_mode == 'release_context':
+                    # Reuse the actual upstream context, already clipped to the video.
+                    # Its end is exclusive; the prompt only splits this fixed interval.
+                    begin = cycle_start / fps
+                    end = (context_end - 1) / fps
+                else:
+                    # Explicit compatibility mode for historical seed-relative runs.
+                    begin = 0 if ri == 0 else cycle_start / fps + config['previous_release_offset_seconds']
+                    end = min(seed / fps + config['after_seed_seconds'], (task['frames'] - 1) / fps)
                 earlier = sample_direction(seed, begin, fps, task['frames'], config['sample_fps'], True)
                 later = sample_direction(seed, end, fps, task['frames'], config['sample_fps'], False)
                 for target_id, box, seed_source in seeds:
                     jobs.append(dict(release_index=ri, target_id=target_id, seed_frame=seed,
+                                     interval_mode=interval_mode, cycle_start_frame=cycle_start,
+                                     context_end_frame=context_end,
                                      release_start_frame=release['start_frame'], release_end_frame=release['end_frame'],
                                      bbox_xyxy=box, width=width, height=height,
                                      seed_path=str(seed_path), seed_sha256=hashlib.sha256(seed_bytes).hexdigest(),

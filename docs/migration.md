@@ -1,5 +1,7 @@
 # 2026-12-17 整合说明
 
+2026-12-18修正：默认追踪范围改为完整周期加释放后实际扩展区间，直接使用上游 `sample.context_end_frame`。取消默认前次释放后0.5秒的空隙及“提示帧后1秒”的终点，避免选帧位置影响覆盖范围。历史规则保留为显式 `seed_window` 模式。此改动没有重跑服务器数据。
+
 代码取自1018实例的三个现有框架，只复制Python代码、模块测试及focus参考图，没有模型、原始视频、信号数据、实验产物、密钥或第三方SAM源码。原文件哈希见 `source_snapshot.json`。
 
 包名映射：`subtask_annotation → sculptor.action_segmentation`、`box_bbox → sculptor.release_bbox`、`tracking → sculptor.video_tracking`。正式入口统一为 `sculptor`；原模块内部的历史实验入口不作为统一流程使用。
