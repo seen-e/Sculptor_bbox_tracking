@@ -1,0 +1,40 @@
+{
+  "model": "Qwen3.8-Flash-Next",
+  "base_url": "http://unused.test/v1",
+  "api_key_env": "TEST_ONLY_VLM_KEY",
+  "context_fps": 5,
+  "overlap_seconds": 1.0,
+  "coarse_grid": 8,
+  "refine_grid": 16,
+  "display_size": 640,
+  "crop_padding_fraction": 0.4,
+  "max_refinement_rounds": 3,
+  "max_transport_retries": 2,
+  "max_format_retries": 1,
+  "max_tokens": 16385,
+  "timeout_seconds": 180,
+  "workers": 24,
+  "temperature": 0,
+  "strategy": "group_grid_v1",
+  "selection_policy": "detach_above_conveyor_v2",
+  "coarse_margin_cells": 0.5,
+  "enable_thinking": false,
+  "crop_scale": 1.5,
+  "sam_candidates": {
+    "enabled": false,
+    "python": "/root/miniconda3/envs/sam3/bin/python",
+    "framework_root": "/mnt/workspace/sculptor_sam_tracking",
+    "backend_config": "/mnt/workspace/sculptor_sam_tracking/config.json",
+    "text_prompt": "cardboard box",
+    "detection_threshold": 0.0,
+    "new_object_threshold": 0.0,
+    "max_num_objects": 128,
+    "request_timeout_seconds": 240,
+    "log_path": "/mnt/workspace/sculptor_box_bbox_detection/outputs/sam_candidate_worker.log"
+  },
+  "release_scene": {
+    "conveyor_prompt": "roller conveyor",
+    "box_prompt": "cardboard box"
+  },
+  "selection_cache_dir": "/mnt/workspace/sculptor_box_bbox_detection/outputs/shared_frame_selection"
+}

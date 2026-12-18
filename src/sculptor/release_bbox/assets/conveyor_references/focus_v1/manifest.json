@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "camera": "observation.images.cam0_focus",
+  "purpose": "Visual examples of the conveyor, not current-frame candidates or target identities",
+  "references": [
+    {
+      "id": "conveyor_ref_01",
+      "image": "ref_01/reference.png",
+      "original": "ref_01/original.png",
+      "mask": "ref_01/mask.png",
+      "overlay": "ref_01/overlay.png",
+      "description": "滚筒承载面位于画面左下方，机械臂在右侧。",
+      "source": {
+        "id": "dvt1201_01_ep000000_release000",
+        "source": "/mnt/workspace/sculptor_experience/sculptor_box_bbox_detection/outputs/focus_post16_100_0z34_20261216/dvt1201_01/episode_000000/release_000/frame_000616.png",
+        "frame_index": 616,
+        "episode_seconds": 20.533333333333335,
+        "dataset_id": "dvt1201_01",
+        "episode_index": 0,
+        "release_index": 0,
+        "camera": "observation.images.cam0_focus",
+        "chosen_candidate": {
+          "candidate_id": 4,
+          "mask_file": "masks/candidate_004.png",
+          "sam_object_id": 0,
+          "score": 0.01289311796426773,
+          "bbox_xyxy": [
+            0,
+            138,
+            100,
+            255
+          ],
+          "mask_area_pixels": 7796
+        }
+      },
+      "sha256": "adf2d042cc6e211a8ba4b9a39fd3c73412efbdc5dcf75a02ddc48614e0855867",
+      "selection": "user_approved",
+      "mask_scope": "visible roller conveyor surface; not an exhaustive ground-truth mask"
+    },
+    {
+      "id": "conveyor_ref_02",
+      "image": "ref_02/reference.png",
+      "original": "ref_02/original.png",
+      "mask": "ref_02/mask.png",
+      "overlay": "ref_02/overlay.png",
+      "description": "滚筒承载面位于画面右下方，能看到平行滚筒和侧边。",
+      "source": {
+        "id": "dvt1201_02_03_ep000030_release006",
+        "source": "/mnt/workspace/sculptor_experience/sculptor_box_bbox_detection/outputs/focus_post16_100_0z34_20261216/dvt1201_02_03/episode_000030/release_006/frame_001781.png",
+        "frame_index": 1781,
+        "episode_seconds": 59.36666666666667,
+        "dataset_id": "dvt1201_02_03",
+        "episode_index": 30,
+        "release_index": 6,
+        "camera": "observation.images.cam0_focus",
+        "chosen_candidate": {
+          "candidate_id": 7,
+          "mask_file": "masks/candidate_007.png",
+          "sam_object_id": 0,
+          "score": 0.007872110232710838,
+          "bbox_xyxy": [
+            131,
+            153,
+            256,
+            256
+          ],
+          "mask_area_pixels": 8258
+        }
+      },
+      "sha256": "03537331ffc7d686c61fa3649ea8ff9993597d710c6de31fe1beddfdf28f379c",
+      "selection": "user_approved",
+      "mask_scope": "visible roller conveyor surface; not an exhaustive ground-truth mask"
+    }
+  ],
+  "selection_note": "用户确认仅01、02作为参考，03、04保留文件但不参与模型输入。"
+}

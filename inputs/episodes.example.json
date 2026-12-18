@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "tasks": [
+    {
+      "dataset_id": "example_dataset",
+      "episode_index": 0,
+      "frames": 900,
+      "fps": 30,
+      "camera": "observation.images.cam0_focus",
+      "video_path": "/path/to/dataset/videos/observation.images.cam0_focus/chunk-000/file-000.mp4",
+      "video_start_seconds": 0,
+      "annotation_path": "/path/to/approved_action_annotations/example_dataset/episode_000000.json",
+      "signal_files": []
+    }
+  ]
+}

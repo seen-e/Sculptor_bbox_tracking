@@ -1,0 +1,767 @@
+[
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/segmentation/engine.py",
+    "sha256": "83b01a5907b34686c0a8a90263698dbc241f69729baace9d1be83405d3a9e430",
+    "bytes": 7773
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/segmentation/refine_adsorption.py",
+    "sha256": "6ae2736d6082d67c49b6bc88ea8af4fa8d8f112126eda3caf1c7b15de9ddbec5",
+    "bytes": 3573
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/segmentation/actions.py",
+    "sha256": "78caf2b09485a325551ed53e437aa5d782feaaac5716bcfbe01f0c0f178002b6",
+    "bytes": 974
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/segmentation/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/config/settings.py",
+    "sha256": "64a5a76e5f2792ffac76229c758e082b89b023164e950d6e3337abd79682f2eb",
+    "bytes": 259
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/config/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/data/reader.py",
+    "sha256": "69809012eb16442a9f48979c9e91b98f2eb724b79b9c52ae75b8d3cd1f5aa3f6",
+    "bytes": 1307
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/data/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/data/manifest.py",
+    "sha256": "144ed0b39d7594c42ae01db974ffc475f9e4c77aeada6981d8c163d9fe060664",
+    "bytes": 3626
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/batch/runner.py",
+    "sha256": "654c302eee13a7f061b5b2bb4356c464d870263abc27f9924783cc248b98843b",
+    "bytes": 2981
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/batch/refine_adsorption.py",
+    "sha256": "3db4ab592385eb0151ff9d486e0341360c27f978dc562497393c6951e2f11e4c",
+    "bytes": 4630
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/batch/worker.py",
+    "sha256": "3da954754060f9c529cef9f07b82107f3ef36c8e9f0327771c29411cc61ebc5c",
+    "bytes": 3301
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/batch/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/batch/__main__.py",
+    "sha256": "d32f8063a16f39abf68221bacf92ed877d8a62d6a2299c919d3dc8d6ec105e5c",
+    "bytes": 218
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/visualization/video.py",
+    "sha256": "b12df63502faa8e1634cd18503e07782ef147bc71967410aa2ba0a2fdfd53af5",
+    "bytes": 11766
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/visualization/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/visualization/unknown_review.py",
+    "sha256": "1bd840875b6c017baf7b5b3b94dece865f4c936a57cf36adb9ceb9ee318cf6bd",
+    "bytes": 7865
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/visualization/gallery.py",
+    "sha256": "9e2bdedc9cc852f966ed4b14c3fd761213dd9a66d4cff1045fc00c4f6276460d",
+    "bytes": 4318
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/visualization/plots.py",
+    "sha256": "f4e148adb0f3b072cfcd6259d687009cd677ccb3ea6166847b9f5cb6f4928eec",
+    "bytes": 1102
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/utils/files.py",
+    "sha256": "637751cfac6b23907d050122ca322e39f310d23c113e1ec742400a11bfe37e4c",
+    "bytes": 333
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/utils/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/cli/batch.py",
+    "sha256": "343c6ec7a03efef1230d05c533a5f9bf5e955029922236bb300bdd70457c426a",
+    "bytes": 1046
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/cli/single.py",
+    "sha256": "97730e307c561856adeae65e8b4a27c8fd6cd2ab11d8090dca52de9d0ca85957",
+    "bytes": 3777
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/cli/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_subtask_annotation/subtask_annotation/cli/__main__.py",
+    "sha256": "4efa562254d9c4d84cadc20866bb0df26b8238c7818ad9a9106685864faf64de",
+    "bytes": 63
+  },
+  {
+    "path": "sculptor_subtask_annotation/tests/test_initial.py",
+    "sha256": "d1bab866b20f0971f7bceb740bdf04f4788c8d46f74a6587edb2f4279e895d3c",
+    "bytes": 1401
+  },
+  {
+    "path": "sculptor_subtask_annotation/tests/test_startup.py",
+    "sha256": "075dd6bdba0deda8a49bd824057d797d04584f348e11e1849e904c90e46c4926",
+    "bytes": 1497
+  },
+  {
+    "path": "sculptor_subtask_annotation/tests/test_segmentation.py",
+    "sha256": "82a28137e634712abd4010426e1025e6c967b78c36b73f8c874f7883bfab8815",
+    "bytes": 2267
+  },
+  {
+    "path": "sculptor_subtask_annotation/tests/test_return.py",
+    "sha256": "2976252a1a804fd35eb9e05a810368a0a88c4b5836d2a103b9ac3f0d939b5a7a",
+    "bytes": 1019
+  },
+  {
+    "path": "sculptor_subtask_annotation/tests/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_subtask_annotation/tests/test_refine_adsorption.py",
+    "sha256": "6571eb7665ee0b35c4d8ae32443d7744c5cfe376c41d9c1590d3b28f6ddd6b7f",
+    "bytes": 1498
+  },
+  {
+    "path": "sculptor_subtask_annotation/tests/test_cycle_constraint.py",
+    "sha256": "d26c7640c42ed54edb1c9f2dccba4ffb9f81938d5ec1372b224df4b57343ee9d",
+    "bytes": 1866
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/__main__.py",
+    "sha256": "95712336af4003f79db472bf023d55744d2fa995279771e7875fc346d368f4b3",
+    "bytes": 1724
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_flow/workflow.py",
+    "sha256": "920dae1170ceb8d2c8e49531254eb12e0d6bed5190fbcf82d42ad2e05a6edd38",
+    "bytes": 9640
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_flow/options.py",
+    "sha256": "7611314353b956ce40b53fec47867acd71527017330337afe6189c5f83516d7c",
+    "bytes": 884
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_flow/__init__.py",
+    "sha256": "d7cd57e9b6981858d9314d53fe0b3400521f8d904f7f6e21a5ae4750f382ac1d",
+    "bytes": 61
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_flow/localization.py",
+    "sha256": "8a359dd2c7b9d980afa55330ba871679452ea7001b1acfc701eb3f4d5e938ddc",
+    "bytes": 7073
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_flow/reference_review.py",
+    "sha256": "afb7f89e39ffa2c086ea1e73a74e2adf140306c8e3e48b6cd5ccf0eec4d6a200",
+    "bytes": 4785
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/data/video.py",
+    "sha256": "346ea2287788cbf57e0e7fd52cd6e1e94abc42df01fba01f0177158f06522b8a",
+    "bytes": 775
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/data/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/data/manifest.py",
+    "sha256": "a093ce9e93eb08db1accb94410a050b530c769e6d49a66f77e0e8fee8c14335f",
+    "bytes": 3727
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/grid_refinement/workflow.py",
+    "sha256": "860e1038670f6c0beb1e3de289ff227f0077deb5b2ecdcbf5665d4eaf3dd0840",
+    "bytes": 8640
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/grid_refinement/__init__.py",
+    "sha256": "3b37b5d2c80fdf861ab5f2c3de5045f525f52b616e023a8993783767dad5e489",
+    "bytes": 47
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/grid_refinement/group.py",
+    "sha256": "bac3c83a86e4d121953603be173f40df2d5e59740183bf7649288fc132592e72",
+    "bytes": 2162
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/pipeline/runner.py",
+    "sha256": "a31d185754d8a24c1970004dfe76415a0a6e21e5e37d7423bb07a547a9e902a4",
+    "bytes": 2981
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/pipeline/release_bbox.py",
+    "sha256": "d63d6b8e10543b66341b5a3a41a64153bc60ff828e8d2c3aa5e8c9ec561903dc",
+    "bytes": 8559
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/pipeline/dual_release_bbox.py",
+    "sha256": "1527617a55c01599fef372c7a528361e97572d7274228df67536308307c6bae9",
+    "bytes": 12280
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/pipeline/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/pipeline/subset.py",
+    "sha256": "28da4c0f83b00082d1cea33065b7f8228ae8953e0d4b61b32f06b148c93b0acf",
+    "bytes": 5206
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/pipeline/recheck.py",
+    "sha256": "302df1c1cc8567a8ec6877d4e830f3749357a5254e7998b17c1fc9d8fc9b6045",
+    "bytes": 9234
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/visualization/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/visualization/review.py",
+    "sha256": "40747dfa87752648cf468379e885bdbb835c6a31739ca06a316a55435dae881b",
+    "bytes": 2521
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_scene/review_status.py",
+    "sha256": "edf3d063a6e1711dfad241b21e60055255f8d1ce118a69766197352b27a4e694",
+    "bytes": 1640
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_scene/workflow.py",
+    "sha256": "6d744526ac2b664af8d1ef021acd5d28a954bc26705289f5f1747aea54eead01",
+    "bytes": 988
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_scene/runner.py",
+    "sha256": "176f7c170a7dcc8749069c4d761aaaae6e82ead1fbe50f5dded2366218734d7f",
+    "bytes": 6021
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_scene/visuals.py",
+    "sha256": "59c74f8485fa01e24118f7b4c3cf855c95573746ab6d6e053c42f35515e78dee",
+    "bytes": 4026
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_scene/legacy_workflow.py",
+    "sha256": "aeb1f373c85c2e727aad1b22839e00db11711c9e78550ff1d804dd5c8569d32d",
+    "bytes": 5831
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_scene/__init__.py",
+    "sha256": "d722ecdc823b38953c4f1111d2a90a70987b23c24f2d6d67896cc5939abe26ea",
+    "bytes": 74
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_scene/review.py",
+    "sha256": "c837699d38ec99637a7101acf1952e6238029e0ebf93ddbed33f6a430241c1c4",
+    "bytes": 7415
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_scene/contracts.py",
+    "sha256": "05175ff4f3a2f82a3b3567ecf416fa69522eda5989765d740bbff2adf0c5ece0",
+    "bytes": 4891
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_scene/choice.py",
+    "sha256": "bf5a87c317254d8ccf3cde4f2926d9367484a378e36aa65dd73c90f7196823ef",
+    "bytes": 3625
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_scene/selection.py",
+    "sha256": "f1d6db6b5a068e0db91ea830fb282b55980609835c3aa746bc9ce606638819f9",
+    "bytes": 3040
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/release_scene/segmentation.py",
+    "sha256": "52acdf771c92c42035559236f5c35ac45de6b1f475f296d357625ccbef19e7d1",
+    "bytes": 2842
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/workflow.py",
+    "sha256": "0ee657cbeb4f23dc2e0a075b0deb01055434da6a1e4e8a3d5e1404e7356984c7",
+    "bytes": 6363
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/workflow_crop.py",
+    "sha256": "011323e1ed819111db91c5c42428f100d273f1026ffcd0f9951d1475e40a8488",
+    "bytes": 383
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/geometry.py",
+    "sha256": "16091a520971b27788266c18c2f256168d5ab98d1c7b51c09632886a637c9c41",
+    "bytes": 1856
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/shared_selection.py",
+    "sha256": "89e7663244cdae7cc075959961877e7c9d26c8130a7043a0160c0a4928a27c91",
+    "bytes": 780
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/conveyor_references.py",
+    "sha256": "86402370a981d896b6533ec641ee4c512b067b2ffdd69c213fb63df771ceaf3e",
+    "bytes": 2772
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/workflow_v3.py",
+    "sha256": "dd0f7755c5d9a74dc23135a602bed54938461cf9bbeff9f3f0ffee8f45e9dfdc",
+    "bytes": 10689
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/prompts.py",
+    "sha256": "17ead0f9dc00d363e449d0396b94fa940a62ee4f107bd143195111db4248741d",
+    "bytes": 3100
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/review.py",
+    "sha256": "4e975db3ecd8f55a245a741a640f1afa3d95eeabedfa55beccea1738337d52d7",
+    "bytes": 2242
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/structured.py",
+    "sha256": "7af3f1f34612c618c7a010cfc4a10fd9543030c3c3aecc91367c6cdd08fa3e13",
+    "bytes": 7053
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/directional.py",
+    "sha256": "1ae7b54f53000cd2822e839e1fcb292ace899110cc09cfb12dd8b44344ee9be6",
+    "bytes": 2115
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/client.py",
+    "sha256": "68dd356fd9b06e3374a640c761a742ecdaee1f4addf6e2d8dff2be393beb62fe",
+    "bytes": 5622
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/agent/__main__.py",
+    "sha256": "58697ee6047b214fd26d3302f7290d749459b70f09a21cdd647afe20d1f8bfb0",
+    "bytes": 2878
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/sam_candidates/render.py",
+    "sha256": "523655faa7f1d28089e46e3110bb39221123b78f5b99cd50bb0989a18141f17e",
+    "bytes": 2968
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/sam_candidates/decision.py",
+    "sha256": "d2f5b8186e8efd18ff0b7480b9d7378dd51802ec161266cd2cfcfae39bdf4fdc",
+    "bytes": 6299
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/sam_candidates/io.py",
+    "sha256": "e3b1401296965ecb5a67de7bffef6248db81e1ad36d071c8b01d8256ccbc74a1",
+    "bytes": 457
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/sam_candidates/gpu_batch.py",
+    "sha256": "7624e325336277cc5c9ffb6a152ffa35337844e69712a0aaa8c1c4d9643b7b38",
+    "bytes": 6187
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/sam_candidates/provider.py",
+    "sha256": "de70bb056f5c11224286662087ead7e8818a47670e70eba1d2878373a02a4dbc",
+    "bytes": 5232
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/sam_candidates/worker.py",
+    "sha256": "fbb57de631b0768a33bf2bc2c7bbb38bd93dc5c4404023a98e2b4a00199d66ff",
+    "bytes": 4518
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/sam_candidates/__init__.py",
+    "sha256": "93b5844f939915ccc4606eb44081d4e19ec1b9cc105e39d8993a7828e955194e",
+    "bytes": 77
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/sam_candidates/batching.py",
+    "sha256": "d656d2177fe3a59ccae315dcb4a10b285b1a775f84076b654f1cdbd63d04836a",
+    "bytes": 2271
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/midpoint_scene/workflow.py",
+    "sha256": "f87d84b9371411a05089547e66775ea021fc8ae7b83df9988ab97df5b8166a18",
+    "bytes": 8014
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/midpoint_scene/frames.py",
+    "sha256": "34dd130c2b69a6c2661a4cbd87f38976f599b64301469c41dd59dfa022384f3d",
+    "bytes": 1028
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/midpoint_scene/spatial.py",
+    "sha256": "a5cbfbccc7ef85ffa6a7e28b41493ccb8bdcc4ede4fa508aee7184ef4b1f3b00",
+    "bytes": 5517
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/midpoint_scene/__init__.py",
+    "sha256": "46c3acc1b5df237ee79961fb5062cba679ff31a98e5114563f7ba6b3eb4303a8",
+    "bytes": 78
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/midpoint_scene/review.py",
+    "sha256": "10222a2c6a6eca39b64a1497ecf1a136ca5110a568bc7a5e1763a5473afa67f0",
+    "bytes": 6624
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/midpoint_scene/prepare.py",
+    "sha256": "1c85f59abb9b5de209f0ae540b269abee897be872afa739edfcb4a12777e5fa6",
+    "bytes": 914
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/detection/http_backend.py",
+    "sha256": "f0015b418872c39f7dd4472089026b122ef25c083392a202bfae6f88646b69c0",
+    "bytes": 1866
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/detection/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "sculptor_box_bbox_detection/box_bbox/detection/contracts.py",
+    "sha256": "ffbcb1546bbe880b675a291d516cced316eb0a9f361733258a0c2dad2bf3d882",
+    "bytes": 983
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_preserved_results.py",
+    "sha256": "0e0b21c0f22d5de1c3b5df667f42d05b74b252b00da5003b98e18a08a456c06f",
+    "bytes": 1905
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_batching.py",
+    "sha256": "f20662d2a9743032e6223bb43525ab79a5fbc23ed5746a67ec2e8cbacbfc0c7c",
+    "bytes": 2066
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_conveyor_references.py",
+    "sha256": "63c911fdd3e529e3bea4079206a05d049eb1972803b124c4bd9d297a98863e1a",
+    "bytes": 2934
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_dual_partition.py",
+    "sha256": "5619533d447b4adbd3c63a44b397f0a0a9acb17ed711475a70e7684faa628d00",
+    "bytes": 625
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_midpoint_scene.py",
+    "sha256": "b73134ea748a8aa992ba48092c956e39c78bf90f4b8e0eb154ff3e43b40ed551",
+    "bytes": 10818
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_recheck.py",
+    "sha256": "95f68afcc3ee7f95332f19e1d31dd6ba4de5d9399a0fa99bcd43d93328dde905",
+    "bytes": 2123
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_grid_client.py",
+    "sha256": "f0e094167cff4d30ad1c0e8eb574392fbe1406dc7f4c3211cafe79bc365d50e0",
+    "bytes": 2894
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_release_flow.py",
+    "sha256": "26c23ef565e644e93c3cd857519456caca7a6e6baeee3f4a8f8e38e54873a264",
+    "bytes": 9186
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_structured.py",
+    "sha256": "66f85f739a850f49b4bcaae771670d74ad40bafdfa0ef5e18a65792d400906b0",
+    "bytes": 2922
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_grid_agent.py",
+    "sha256": "2f33ad062436c2996e76752289c91b7ecf2695c729675f630025ea2550e982d0",
+    "bytes": 2273
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_release_bbox.py",
+    "sha256": "f6b432e0abe43f5443a684e834e96a8792ea08168392d213029c7d9c9040577c",
+    "bytes": 3273
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_reference_only_flow.py",
+    "sha256": "0b918f93d20a23f2da830f16b1d41012be5839b11fdf33b12a2a8ff973dceef9",
+    "bytes": 4305
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_scene_integration.py",
+    "sha256": "dd9cab2cdb54839140881a13e49dc729131b3c77d3baa777ae5b3a0417830281",
+    "bytes": 3723
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_directional.py",
+    "sha256": "138ebcd25899dac9b2881c62aca6371341e3f1635ebaf4fc3f2232fd88238896",
+    "bytes": 1008
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_contract.py",
+    "sha256": "d0ff1a3a5cc04625939c65bfa232e38952d87e70d1c9940aa7aa13852f0f6a75",
+    "bytes": 893
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_release_scene.py",
+    "sha256": "058d99ae1b89771b7f2ded6ebf0d9495c014eb35f1983ab4e8b422536092f225",
+    "bytes": 3343
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_box_score_filter.py",
+    "sha256": "e6c646d7c5cbee9bd8314504e126ade5a58ce9baae96b057dbfbe137a31885f2",
+    "bytes": 662
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_pipeline.py",
+    "sha256": "c9bdaa4f5f587ae7310314d98aee5690271a49c169f86bb55b9088396b6d616c",
+    "bytes": 1199
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_human_review.py",
+    "sha256": "694c22ca13627fe907e8ac41bcc4b2c88d2f06c87d1f95fcdd0d044c46c8efdf",
+    "bytes": 2321
+  },
+  {
+    "path": "sculptor_box_bbox_detection/tests/test_group_grid.py",
+    "sha256": "23af8c8c40ab5eb8a7c593c150d6f755ee164a940214005b407e7269644061a9",
+    "bytes": 3756
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/README.md",
+    "sha256": "0c18a8d210accc8c5d7b93d01520f0bf37956f4b382bf4568c000118bc97f2e7",
+    "bytes": 2101
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/index.html",
+    "sha256": "3bb71babe5fa0be32744b0e706db25350c8cfc6875a3bf5bae81139817556175",
+    "bytes": 1844
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/manifest.json",
+    "sha256": "6a78a36b3bf23d218040f849e751a37eb1994d45c149bac7b48607fd0ea91179",
+    "bytes": 2896
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_01/mask.png",
+    "sha256": "f56e8304226dadb3fb30fb56ce033ba8e136dd4a98c06058025655ece183fd0f",
+    "bytes": 856
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_01/original.png",
+    "sha256": "777d2652ae4adde2010a650069f90d34c4ae117fe23a3ee428d0a6f9907e27c0",
+    "bytes": 83278
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_01/reference.png",
+    "sha256": "adf2d042cc6e211a8ba4b9a39fd3c73412efbdc5dcf75a02ddc48614e0855867",
+    "bytes": 108970
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_01/overlay.png",
+    "sha256": "2b9e5a2e4674293ce0f64fe65a3e461c3d5913e4de998d32cb3a21ceed7bccfe",
+    "bytes": 84518
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_02/mask.png",
+    "sha256": "194c47a876f2bcbc7aafaaacf2fd7b47502baca9cf68311c172009ee1e887d10",
+    "bytes": 778
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_02/original.png",
+    "sha256": "facca644cd3c595dbb610148555bd5036125fd42884ba26d3a6f7016cd9d1825",
+    "bytes": 86852
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_02/reference.png",
+    "sha256": "03537331ffc7d686c61fa3649ea8ff9993597d710c6de31fe1beddfdf28f379c",
+    "bytes": 111610
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_02/overlay.png",
+    "sha256": "4dfd9aeecd3671757762bb6cbe704fab219eaded75f87505b84eb56d3d5d876e",
+    "bytes": 86446
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_04/mask.png",
+    "sha256": "52e04962e5352ddff8c74fb153dc39ab4015ae26449ffc4b51ed71dee6c9699f",
+    "bytes": 687
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_04/original.png",
+    "sha256": "18acacf3d2cc39945821bfd1b4c390bd0329e2932e501dca7c11c4c3ba21f15f",
+    "bytes": 80486
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_04/reference.png",
+    "sha256": "0a5a689c41b015920c9684452ed2e77727ea4972098add726cfe7f867bb0628a",
+    "bytes": 100719
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_04/overlay.png",
+    "sha256": "a1dcaa75d60c862873eb325edc4c82821ae9b6e13827f811a9ea772ee6327b42",
+    "bytes": 81016
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_03/mask.png",
+    "sha256": "0dc3c43c9594172cdc3b7ccbbdd6dc42810e4a8d27b75f923907111687495ab7",
+    "bytes": 1008
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_03/original.png",
+    "sha256": "871e95162e55df40c0eb71f17bc9bb68f9d295173725478fe2999b0f217215ee",
+    "bytes": 85120
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_03/reference.png",
+    "sha256": "ae30d5e9ec42b097f693fa7e882ecd57a27410f92bfe14216dc1b37443b905e9",
+    "bytes": 110855
+  },
+  {
+    "path": "sculptor_box_bbox_detection/assets/conveyor_references/focus_v1/ref_03/overlay.png",
+    "sha256": "502115e4b2ed2fb264adfa0676ffd0b376e4b0853608dff707234e8f9b331d45",
+    "bytes": 86046
+  },
+  {
+    "path": "sculptor_sam_tracking/tracking/approved.py",
+    "sha256": "e83e6e6fe3fc90608a26c4eca6b1030845395e559a44b1cd0df4eb288e89da63",
+    "bytes": 14185
+  },
+  {
+    "path": "sculptor_sam_tracking/tracking/compatibility.py",
+    "sha256": "a608160ab17e06d46092b8bf08182386a55933da1bbab2883f84715338e27cc1",
+    "bytes": 1126
+  },
+  {
+    "path": "sculptor_sam_tracking/tracking/stage.py",
+    "sha256": "9534eb2e1a6b75aba0c014a31ebbb596598f802a6680b6f4fa32de2391e27cc1",
+    "bytes": 1669
+  },
+  {
+    "path": "sculptor_sam_tracking/tracking/runner.py",
+    "sha256": "91944d43456eee3c1f2153fbd5eccf70b6b55a8d280cc7b20fb97ee84636e2ea",
+    "bytes": 7961
+  },
+  {
+    "path": "sculptor_sam_tracking/tracking/approach_retry.py",
+    "sha256": "4bf9f251cb3161aafaa1d3afad79dbaebaad63fffe4e94a8fc15fc4bafe558fe",
+    "bytes": 7836
+  },
+  {
+    "path": "sculptor_sam_tracking/tracking/__init__.py",
+    "sha256": "639c3af7cbbe2ee2559f687aa8be4e01ecc5d3859cf2861bdb74524180234728",
+    "bytes": 46
+  },
+  {
+    "path": "sculptor_sam_tracking/tracking/media.py",
+    "sha256": "757dc5f67ae45dcd31207d0d6f8b007787bedd686835b3ce9931188761897989",
+    "bytes": 948
+  },
+  {
+    "path": "sculptor_sam_tracking/tracking/planning.py",
+    "sha256": "386b494561fc29de88afb2641cd8f37b88390e1c021e2d0f53a07cd433a65487",
+    "bytes": 9703
+  },
+  {
+    "path": "sculptor_sam_tracking/tracking/backend.py",
+    "sha256": "a28ce076b0faccdc64a018a6748b84cae656df5208982afcf1d0bceaef3dac55",
+    "bytes": 7333
+  },
+  {
+    "path": "sculptor_sam_tracking/tracking/backend_native.py",
+    "sha256": "c2719e0c40197894e4c185532ba206e7bebbe83e355b0a452ebcf307848607b2",
+    "bytes": 3833
+  },
+  {
+    "path": "sculptor_sam_tracking/tracking/visualization.py",
+    "sha256": "3a250d7fb765c09a9f248237f9cca110c232d1d0dc10240e722868291f281b92",
+    "bytes": 12011
+  },
+  {
+    "path": "sculptor_sam_tracking/tests/test_compatibility.py",
+    "sha256": "aca9bb712f1afec616b99d79f5974d514d08bb70760b1b629169d7c0627ab003",
+    "bytes": 891
+  },
+  {
+    "path": "sculptor_sam_tracking/tests/test_approved.py",
+    "sha256": "177b078e209cd82aa4dd7d2d2b69a1f0fd29da57a969120098224a37f417084d",
+    "bytes": 3293
+  },
+  {
+    "path": "sculptor_sam_tracking/tests/test_runner.py",
+    "sha256": "b3ccbad05b4ae074050ec717952f05d105b153160863dea3f3b48b823d535ce3",
+    "bytes": 2230
+  },
+  {
+    "path": "sculptor_sam_tracking/tests/test_seed_fallback.py",
+    "sha256": "8570eaa39440b7879136f4e0f78b8819af7dab0589556dbe825179187d583be7",
+    "bytes": 1822
+  },
+  {
+    "path": "sculptor_sam_tracking/tests/smoke_approach_retry.py",
+    "sha256": "e1728be71fb829267a49fa6c9af72acce69e61f2e7c917995b1a2303a2b03e1d",
+    "bytes": 2808
+  },
+  {
+    "path": "sculptor_sam_tracking/tests/test_planning.py",
+    "sha256": "e90d7fe49b6c0fdf13a0032411b54e07ba568da3efefa3317483ffe19cc87be3",
+    "bytes": 1508
+  },
+  {
+    "path": "sculptor_sam_tracking/tests/test_approach_retry.py",
+    "sha256": "b753b352a8385dac0ea803257928e66f25c9acffdff0f6117aae92731c2d5cbe",
+    "bytes": 6113
+  },
+  {
+    "path": "sculptor_sam_tracking/tests/test_sam_candidate_seed.py",
+    "sha256": "41f51d30dacc389a1ad83572044e5f0aa4d93e6afadb0beca2b511831fbf641c",
+    "bytes": 1677
+  }
+]

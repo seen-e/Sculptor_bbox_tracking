@@ -1,0 +1,75 @@
+{
+  "manifest": "../inputs/episodes.example.json",
+  "output_root": "../outputs/focus_run",
+  "runtime": {
+    "sam_python": "/root/miniconda3/envs/sam3/bin/python",
+    "tracking_python": "/root/miniconda3/envs/sam3/bin/python",
+    "sam_source": "/path/to/sam3/source"
+  },
+  "segmentation": {
+    "mode": "existing",
+    "existing_root": "/path/to/approved_action_annotations",
+    "workers": 24,
+    "release_value": 0,
+    "parameters": {
+      "smooth_seconds": 0.17,
+      "plateau_seconds": 0.5,
+      "min_pressure_gap": 3.0,
+      "max_plateau_mad": 1.5,
+      "band_fraction": 0.18,
+      "max_gap_seconds": 0.15
+    }
+  },
+  "release_bbox": {
+    "api_name": "0z34",
+    "model": "Qwen3.8-Flash-Next",
+    "base_url": "http://1993781598432617.vpc.cn-wulanchabu.pai-eas.aliyuncs.com/api/predict/quickstart_deploy_20261102_0z34/v1",
+    "api_key_env": "SCULPTOR_VLM_API_KEY_0Z34",
+    "workers": 24,
+    "frame_selection_mode": "vlm",
+    "localization_mode": "sam_candidates",
+    "context_fps": 5,
+    "release_post_context_seconds": 1.6,
+    "max_frame_attempts": 3,
+    "max_tokens": 16385,
+    "temperature": 0,
+    "enable_thinking": false,
+    "timeout_seconds": 180,
+    "max_transport_retries": 2,
+    "max_format_retries": 1,
+    "conveyor_references": {"enabled": true, "max_images": 2},
+    "release_scene": {
+      "box_prompt": "box",
+      "conveyor_prompt": "roller conveyor",
+      "box_score_threshold": 0.001
+    },
+    "sam_candidates": {
+      "text_prompt": "box",
+      "batch_size": 96,
+      "batch_wait_seconds": 1,
+      "detection_threshold": 0,
+      "new_object_threshold": 0,
+      "max_num_objects": 128,
+      "request_timeout_seconds": 900
+    }
+  },
+  "candidate_model": {
+    "model_type": "sam3.1",
+    "checkpoint": "/mnt/data/chachaxu/model/sam3.1/sam3.1_multiplex.pt",
+    "minimum_seed_iou": 0.1
+  },
+  "tracking": {
+    "model_type": "sam3",
+    "checkpoint": "/mnt/data/chachaxu/model/sam3/sam3.pt",
+    "sample_fps": 10,
+    "previous_release_offset_seconds": 0.5,
+    "after_seed_seconds": 1,
+    "models": 2,
+    "gpu_ids": [0],
+    "segments_per_model": 2,
+    "accepted_seed_statuses": ["model_accepted"],
+    "minimum_seed_iou": 0.1,
+    "save_masks": false,
+    "approach_retry_enabled": true
+  }
+}
